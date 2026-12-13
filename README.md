@@ -1,5 +1,7 @@
 # AI-Powered React Web Application
 
+[![GitHub repository](https://img.shields.io/badge/GitHub-kalyan870%2FAI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development-181717?style=flat-square&logo=github)](https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development) [![Primary language](https://img.shields.io/badge/Primary%20language--2563eb?style=flat-square)](https://github.com/kalyan870/AI-Powered-React-Web-Application-Built-with-OnSpace-AI-Full-Stack-AI-Assisted-Development) [![Hosted preview](https://img.shields.io/badge/Hosted%20preview-Open-2ea44f?style=flat-square)](https://react-9bhfes.onspace.build)
+
 <p align="center"><strong>A hosted React web-app showcase created with OnSpace AI.</strong></p>
 
 ## Demo
